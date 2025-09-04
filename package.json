@@ -1,0 +1,40 @@
+{
+  "name": "eslint-plugin-split-imports",
+  "version": "1.0.0",
+  "description": "ESLint plugin to split grouped import statements into separate lines",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "imports",
+    "split",
+    "code-style",
+    "linting"
+  ],
+  "author": "Frank Jaskon",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "peerDependencies": {
+    "eslint": ">=6.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "scripts": {
+    "test": "node tests/split-imports.test.js",
+    "lint": "eslint .",
+    "prepublishOnly": "npm test"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ]
+}
