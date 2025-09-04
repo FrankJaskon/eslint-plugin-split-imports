@@ -17,6 +17,14 @@
   ],
   "author": "Frank Jaskon",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frankjaskon/eslint-plugin-split-imports.git"
+  },
+  "homepage": "https://github.com/frankjaskon/eslint-plugin-split-imports#readme",
+  "bugs": {
+    "url": "https://github.com/frankjaskon/eslint-plugin-split-imports/issues"
+  },
   "engines": {
     "node": ">=12.0.0"
   },
@@ -24,7 +32,8 @@
     "eslint": ">=6.0.0"
   },
   "devDependencies": {
-    "eslint": "^8.0.0"
+    "eslint": "^8.0.0",
+    "eslint-plugin-split-imports": "^1.0.0"
   },
   "scripts": {
     "test": "node tests/split-imports.test.js",

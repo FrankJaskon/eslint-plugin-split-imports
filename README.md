@@ -76,7 +76,7 @@ The rule accepts no options and is automatically fixable.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/frankjaskon/eslint-plugin-split-imports/blob/main/LICENSE) file for details.
 
 ## Changelog
 
